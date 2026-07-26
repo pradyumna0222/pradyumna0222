@@ -1,6 +1,6 @@
 <div align="center">
 
-# Pradyumna
+# Ramadurgam Pradyumna
 
 ### Cybersecurity • Networking • AI for Security
 
