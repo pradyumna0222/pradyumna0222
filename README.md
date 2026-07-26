@@ -1,16 +1,27 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**pradyumna0222/pradyumna0222** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Pradyumna
 
-Here are some ideas to get you started:
+### Cybersecurity • Networking • AI for Security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+I build secure systems and work on CDN security, threat detection, and practical cybersecurity projects.
+
+### Currently working on
+- Content Delivery Networks
+- AI-driven threat detection
+- Privacy-first security systems
+- Quantum-resistant security ideas
+
+### Tech
+C++ • Python • JavaScript • Linux • Git • Docker
+
+### Featured projects
+- Secure Dead Man's Switch
+- Air-Gapped MPLS Copilot
+- Student Dropout Predictor
+- Ransomware Detection Early Warning
+- Turbojet Digital Twin
