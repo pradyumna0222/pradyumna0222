@@ -8,8 +8,6 @@
 
 ---
 
-I build secure systems and work on CDN security, threat detection, and practical cybersecurity projects.
-
 ### Currently working on
 - Content Delivery Networks
 - AI-driven threat detection
