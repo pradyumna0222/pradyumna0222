@@ -8,12 +8,6 @@
 
 ---
 
-### Currently working on
-- Content Delivery Networks
-- AI-driven threat detection
-- Privacy-first security systems
-- Quantum-resistant security ideas
-
 ### Tech
 C++ • Python • JavaScript • Linux • Git • Docker
 
